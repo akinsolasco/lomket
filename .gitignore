@@ -1,0 +1,10 @@
+/storage/enrollments.json.tmp
+/storage/admin.json
+/storage/admin.json.tmp
+/storage/receipts/*
+!/storage/receipts/.gitkeep
+/Lomket_Hostinger_Upload/
+/Lomket_Hostinger_Upload.zip
+/preview.html
+/preview-localhost-*.png
+/php-localhost-*.png
